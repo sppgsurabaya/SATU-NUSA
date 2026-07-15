@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SATU NUSA - Sistem Terintegrasi</title>
+    <!-- Bisa tambahkan favicon/logo aplikasi Anda di sini -->
+    <style>
+        body, html { 
+            margin: 0; 
+            padding: 0; 
+            height: 100%; 
+            overflow: hidden; 
+            background-color: #f3f6f9; /* Sesuai warna background aplikasi Anda */
+        }
+        .app-container {
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            position: relative;
+        }
+        .app-iframe {
+            position: absolute;
+            /* MARGIN NEGATIF INI YANG MENYEMBUNYIKAN BANNER GOOGLE */
+            top: -28px; 
+            left: 0;
+            width: 100%;
+            /* Tambahkan tinggi ekstra untuk mengkompensasi bagian atas yang terpotong */
+            height: calc(100% + 28px); 
+            border: none;
+        }
+        
+        /* Penyesuaian margin pemotongan untuk layar HP */
+        @media screen and (max-width: 768px) {
+            .app-iframe {
+                top: -35px; /* Banner di HP biasanya lebih tebal karena text wrap */
+                height: calc(100% + 35px);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="app-container">
+        <!-- Masukkan link Web App Exec Anda di sini -->
+        <iframe class="app-iframe" src="https://script.google.com/macros/s/AKfycbzC9a2HE0CyH3XVYf8XB8D6UGZjvIvHpOD-0jL8RawhV-MlapLu1v1C7QsR0RVD4TvU/exec" allowfullscreen></iframe>
+    </div>
+</body>
+</html>
